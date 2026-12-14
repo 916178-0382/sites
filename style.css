@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c31;--line:#293653;--text:#edf2ff;--muted:#aab6cf;--accent:#8b9cff}
+body{margin:0;background:radial-gradient(ellipse at top left,#1c2850 0,#0b1020 48%);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.top,main,footer{width:min(1050px,calc(100% - 32px));margin:auto}
+.top{padding:42px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.eyebrow{color:#9eafff;letter-spacing:.18em;font-size:11px;font-weight:700;margin:0 0 8px}
+h1{font-size:clamp(26px,4vw,38px);margin:0;line-height:1.2}
+.sub,.hint,.muted,footer{color:var(--muted)}
+.sub{margin:10px 0 0}.pill{border:1px solid #6678d5;color:#c4ceff;border-radius:999px;padding:7px 13px;font-size:12px;letter-spacing:.1em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:28px}
+.panel{background:rgba(20,28,49,.94);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 14px 40px #0003;min-width:0}
+h2{margin:0 0 16px;font-size:18px}
+label{display:block;font-size:13px;color:#d7e0f5;margin-bottom:7px}
+.search-row{display:flex;gap:8px}
+input[type=search],input[type=url]{min-width:0;flex:1;background:#0b1326;color:var(--text);border:1px solid #3a4969;border-radius:9px;padding:12px;outline:none}
+input:focus{border-color:var(--accent)}
+button,.file-button{border:0;border-radius:9px;padding:11px 15px;background:#788aff;color:#091026;font-weight:700;cursor:pointer;white-space:nowrap}
+button:hover,.file-button:hover{filter:brightness(1.1)}
+.secondary{background:#293653;color:var(--text)}
+.search-engines,.file-row{display:flex;gap:9px;margin-top:12px;flex-wrap:wrap}
+.hint{font-size:12px;margin:11px 0}
+.status{color:#c5d0ea;font-size:13px;min-height:22px;margin-top:8px}
+.file-button{display:inline-block}.file-button input{display:none}
+.player-panel{grid-column:1/-1}.player-heading{display:flex;justify-content:space-between;align-items:center}
+.player-heading h2{margin-bottom:12px}
+.player{min-height:360px;background:#05070d;border:1px solid #34415e;border-radius:12px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.player ruffle-player{width:100%;height:min(70vh,650px);min-height:360px}
+.empty{text-align:center;color:#8997b5;padding:35px}.play-icon{font-size:34px;color:#8293ff}
+footer{font-size:12px;padding:0 0 30px}
+@media(max-width:720px){main{grid-template-columns:1fr}.player-panel{grid-column:auto}.top{align-items:flex-start}.search-row{flex-direction:column}.search-row button{width:100%}.player{min-height:280px}}
